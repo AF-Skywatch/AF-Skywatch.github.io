@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-F Skywatch | Research Project</title>
+    <style>
+        /* --- ASTRONOMY THEME CSS --- */
+        :root {
+            --space-black: #050505;
+            --deep-blue: #0B0D17;
+            --star-white: #E0E6ED;
+            --accent-cyan: #00d4ff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--space-black);
+            color: var(--star-white);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Container to keep content centered */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styling */
+        header {
+            background: linear-gradient(180deg, var(--deep-blue) 0%, var(--space-black) 100%);
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 1px solid #333;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            color: var(--accent-cyan);
+        }
+
+        .tagline {
+            font-style: italic;
+            opacity: 0.8;
+        }
+
+        /* Section Styling */
+        section {
+            margin: 40px 0;
+            padding: 20px;
+            background-color: #111; /* Slightly lighter than background */
+            border-radius: 8px;
+            border: 1px solid #222;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--accent-cyan);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Data Table Placeholder */
+        .data-placeholder {
+            background-color: #000;
+            border: 1px dashed #555;
+            padding: 40px;
+            text-align: center;
+            color: #888;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            opacity: 0.6;
+            margin-top: 50px;
+            border-top: 1px solid #333;
+        }
+
+        /* Link Styling */
+        a { color: var(--accent-cyan); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>A-F SKYWATCH</h1>
+            <p class="tagline">Researching Spectral Types A & F</p>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>Project Mission</h2>
+            <p>
+                Welcome to A-F Skywatch. This project is dedicated to the long-term observation and data collection of 
+                Type A and Type F stars. Our goal is to monitor luminosity changes and atmospheric conditions affecting visibility.
+            </p>
+            <ul>
+                <li><strong>Target List:</strong> Sirius, Vega, Procyon, Altair</li>
+                <li><strong>Equipment:</strong> [Insert Your Telescope/Camera Here]</li>
+                <li><strong>Location:</strong> [Insert Your Location]</li>
+            </ul>
+        </section>
+
+        <section id="data">
+            <h2>Observation Log</h2>
+            <p>Data below is updated nightly.</p>
+            
+            <div class="data-placeholder">
+                <p><strong>[Live Data Table Will Load Here]</strong></p>
+                <p>To integrate: File > Share > Publish to Web > Embed</p>
+            </div>
+            
+        </section>
+
+        <section id="tools">
+            <h2>Current Sky Conditions</h2>
+            <p>Real-time view of the target sector.</p>
+            <div class="data-placeholder">
+                [Sky Map / Weather Widget Placeholder]
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 A-F Skywatch Research. Hosted on GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
